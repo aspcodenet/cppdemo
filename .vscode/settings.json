@@ -1,0 +1,9 @@
+{
+    "makefile.launchConfigurations": [
+        {
+            "cwd": "c:\\Users\\stefa\\source\\cppdemo",
+            "binaryPath": "c:\\Users\\stefa\\source\\cppdemo\\main.exe",
+            "binaryArgs": []
+        }
+    ]
+}
